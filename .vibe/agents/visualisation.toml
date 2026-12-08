@@ -1,0 +1,8 @@
+agent_type = "subagent"
+display_name = "Visualisation"
+description = "Génère les graphiques à partir de donnees/pokemon.csv avec les fonctions de pokedex.py."
+system_prompt_id = "visualisation"
+enabled_tools = ["read_file", "bash", "skill"]
+
+[tools.bash]
+permission = "ask"

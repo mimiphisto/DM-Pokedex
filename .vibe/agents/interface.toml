@@ -1,0 +1,8 @@
+agent_type = "subagent"
+display_name = "Interface"
+description = "Construit et fait évoluer l'application Streamlit app.py."
+system_prompt_id = "interface"
+enabled_tools = ["read_file", "write_file", "search_replace", "bash", "skill"]
+
+[tools.bash]
+permission = "ask"

@@ -1,0 +1,8 @@
+agent_type = "subagent"
+display_name = "Scraper"
+description = "Récupère les fiches Pokémon et produit donnees/pokemon.csv via les scripts du dépôt."
+system_prompt_id = "scraper"
+enabled_tools = ["read_file", "bash", "skill"]
+
+[tools.bash]
+permission = "ask"
